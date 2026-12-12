@@ -9,7 +9,14 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-projects",
+  },{id: "nav-preprints",
+          title: "preprints",
+          description: "Preprints and papers under review, in reverse chronological order.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/preprints/";
+          },
+        },{id: "nav-projects",
           title: "projects",
           description: "Here are some projects on machine learning and statistics that I have worked on!",
           section: "Navigation",
@@ -448,7 +455,7 @@ ninja.data = [{
         title: 'email',
         section: 'Socials',
         handler: () => {
-          window.open("mailto:%62%68%61%74%74%61%64%6E%61%6E%64%69%6E%69%31%33@%67%6D%61%69%6C.%63%6F%6D", "_blank");
+          window.open("mailto:%6E%61%6E%64%69%6E%69_%62%68%61%74%74%61%64@%75.%6E%75%73.%65%64%75", "_blank");
         },
       },{
         id: 'social-github',
