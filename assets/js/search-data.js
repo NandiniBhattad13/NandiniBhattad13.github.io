@@ -9,12 +9,12 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-preprints",
-          title: "preprints",
-          description: "Preprints and papers under review, in reverse chronological order.",
+  },{id: "nav-publications",
+          title: "publications",
+          description: "",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/preprints/";
+            window.location.href = "/publications/";
           },
         },{id: "nav-projects",
           title: "projects",
