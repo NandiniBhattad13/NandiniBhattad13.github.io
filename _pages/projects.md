@@ -3,8 +3,9 @@ layout: page
 title: projects
 permalink: /projects/
 description: Here are some projects on machine learning and statistics that I have worked on!
-nav: true
+nav: false
 nav_order: 3
+published: false # archived: set to true and nav: true to bring the page back
 display_categories: [work, fun]
 horizontal: false
 ---

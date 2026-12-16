@@ -1,4 +1,5 @@
 ---
+published: false # hidden template page; remove this line to publish
 layout: page
 permalink: /repositories/
 title: repositories

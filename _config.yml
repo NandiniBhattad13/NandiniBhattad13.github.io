@@ -145,13 +145,13 @@ newsletter:
 
 collections:
   books:
-    output: true
+    output: false # hidden template content
   news:
     defaults:
       layout: post
     output: true
   projects:
-    output: true
+    output: false # archived: set to true to publish project pages again
 
 # -----------------------------------------------------------------------------
 # Jekyll settings
@@ -222,6 +222,10 @@ defaults:
       path: "assets"
     values:
       sitemap: false
+  - scope:
+      path: "_posts"
+    values:
+      published: false # template sample posts; hidden
 
 sass:
   style: compressed
